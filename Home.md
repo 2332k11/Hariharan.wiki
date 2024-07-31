@@ -1,4 +1,3 @@
-Welcome to the Hariharan wiki!
 <!DOCTYPE html>
 <html>
     <head>
